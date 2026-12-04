@@ -87,12 +87,12 @@ header.nav{position:sticky;top:0;z-index:50;background:rgba(26,7,16,.72);backdro
 
 <style>
 .hero{position:relative;min-height:min(92vh,860px);display:flex;align-items:flex-end;overflow:hidden;color:#fff;background:#1a0710}
-.hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.85}
-.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(26,7,16,.35) 0%,rgba(26,7,16,.1) 40%,rgba(26,7,16,.85) 100%),linear-gradient(90deg,rgba(26,7,16,.7),transparent 65%)}
+.hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 70%}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(74,15,38,.25) 0%,rgba(74,15,38,0) 35%,rgba(74,15,38,.55) 100%),linear-gradient(90deg,rgba(60,10,32,.72) 0%,rgba(60,10,32,.45) 40%,transparent 70%)}
 .hero .wrap{position:relative;z-index:2;width:100%;padding-block:clamp(90px,14vh,140px) clamp(96px,12vh,130px);display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:40px;align-items:end}
 .eyebrow{display:inline-flex;align-items:center;gap:10px;padding:6px 14px 6px 6px;border-radius:999px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);font-size:13px;backdrop-filter:blur(8px)}
 .eyebrow i{font-style:normal;background:var(--gold);color:var(--wine);border-radius:999px;padding:3px 10px;font-weight:700;font-size:12px}
-.hero h1{font-family:"Gowun Batang",serif;font-weight:700;font-size:clamp(40px,6.4vw,84px);line-height:1.08;letter-spacing:-.03em;margin:22px 0 18px;text-wrap:balance}
+.hero h1{text-shadow:0 2px 24px rgba(60,10,32,.35);font-family:"Gowun Batang",serif;font-weight:700;font-size:clamp(40px,6.4vw,84px);line-height:1.08;letter-spacing:-.03em;margin:22px 0 18px;text-wrap:balance}
 .hero h1 em{font-style:normal;color:#f7c9d5}
 .hero p.sub{font-size:clamp(16px,1.4vw,19px);color:rgba(255,255,255,.82);max-width:34rem;margin:0 0 30px}
 .cta{display:flex;gap:12px;flex-wrap:wrap}
@@ -115,7 +115,7 @@ header.nav{position:sticky;top:0;z-index:50;background:rgba(26,7,16,.72);backdro
 </style>
 <section class="hero" id="top">
   <!-- Seedance 2.0 영상 자리: 아래 src를 생성한 영상 주소로 바꾸면 됩니다 -->
-  <video id="heroVideo" autoplay muted loop playsinline preload="auto" poster="https://shop4.flowerbiz.co.kr/thumbnail/145410/500x500/0cb0a50c27328ea295a74aee86fda65e.png" src="https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260702_102608_5fa1187d-9ac6-44fb-82ab-54376200abc0.mp4"></video>
+  <video id="heroVideo" autoplay muted loop playsinline preload="auto" poster="https://shop4.flowerbiz.co.kr/thumbnail/145410/500x500/0cb0a50c27328ea295a74aee86fda65e.png" src="https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20261029_084140_553c4785-d33c-496e-9702-45247fa2fcf3.mp4"></video>
   <div class="wrap">
     <div>
       <a class="eyebrow rise" href="#deal" style="animation-delay:.1s"><i>특가</i>축하·근조 3단화환 <b style="color:#ffd9e2;margin-left:4px">49,000원</b></a>
@@ -304,7 +304,7 @@ section.band{padding:clamp(56px,8vw,110px) 0}
   body{-webkit-tap-highlight-color:transparent}
   .hero{min-height:auto}
   .hero .wrap{padding-top:36px!important;gap:24px}
-  .hero h1{font-size:clamp(34px,10vw,44px);margin:16px 0 12px}
+  .hero h1{text-shadow:0 2px 24px rgba(60,10,32,.35);font-size:clamp(34px,10vw,44px);margin:16px 0 12px}
   .hero p.sub{font-size:15px;margin-bottom:22px}
   .cta .btn{flex:1 1 auto;justify-content:center}
   .stats{gap:22px;margin-top:26px}.stats b{font-size:24px}
