@@ -66,7 +66,13 @@ header.nav{position:sticky;top:0;z-index:50;background:rgba(26,7,16,.72);backdro
 .menu a{color:#f0d6dd;font-size:14px;padding:8px 12px;border-radius:999px;white-space:nowrap;transition:background .25s}
 .menu a:hover{background:rgba(255,255,255,.1);color:#fff}
 .nav .call{background:var(--rose);color:#fff;padding:10px 18px;font-size:14px;white-space:nowrap}
-@media(max-width:900px){.menu{display:none}.nav .call{margin-left:auto}}
+.nav .pcinst{background:transparent;color:#fff;border:1px solid rgba(201,164,106,.7);padding:9px 16px;font-size:14px;white-space:nowrap}
+.nav .pcinst:hover{background:var(--gold);color:var(--wine)}
+.nav .btn{flex:none}
+@media(max-width:1180px){.menu a{padding:8px 8px}}
+@media(max-width:1080px){.menu{display:none}.nav .pcinst{margin-left:auto}}
+@media(max-width:900px){.menu{display:none}.nav .pcinst{margin-left:auto}}
+@media(max-width:700px){.nav .pcinst{display:none}}
 </style>
 <div class="top"><div class="wrap"><span>축하·근조화환부터 난·화분까지, <b>전국 배송</b></span><a href="tel:07077051310">고객센터 <b>070-7705-1310</b></a></div></div>
 <header class="nav"><div class="wrap">
@@ -75,6 +81,7 @@ header.nav{position:sticky;top:0;z-index:50;background:rgba(26,7,16,.72);backdro
     <span>가치플라워<small>마음을 꽃으로 전합니다</small></span>
   </a>
   <nav class="menu" id="menu" aria-label="카테고리"></nav>
+  <button type="button" class="btn pcinst inst-only" data-install><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4M12 6v7M9 10l3 3 3-3"/></svg>바탕화면에 설치</button>
   <a class="btn call" href="tel:07077051310">전화주문</a>
 </div></header>
 
@@ -538,7 +545,14 @@ async function install(){
   if(ev){ev.prompt();const r=await ev.userChoice.catch(()=>null);deferred=null;if(r&&r.outcome==='accepted')toast('바탕화면에 가치플라워를 추가했어요');return}
   if(isIOS){open(head+'<p>iPhone은 애플 정책상 웹사이트가 직접 추가할 수 없어서, Safari에서 두 번만 눌러 주세요.</p><ol><li>화면 아래 공유 버튼 '+share+' 을 누르세요.</li><li><b>홈 화면에 추가</b> → <b>추가</b>를 누르면 끝!</li></ol><div class="row"><button class="btn wine" type="button" data-close>확인했어요</button></div>');return}
   if(isAndroid){open(head+'<p>이 브라우저는 바로 설치를 지원하지 않아요. Chrome에서 열면 버튼 한 번으로 추가돼요.</p><div class="row"><button class="btn wine" type="button" id="extBtn">Chrome으로 열기</button><button class="btn ghost" type="button" data-close>닫기</button></div>');document.getElementById('extBtn').onclick=()=>openExternal(true);return}
-  open(head+'<p>주소창 오른쪽의 설치 아이콘을 누르거나 <b>Ctrl+D</b>로 즐겨찾기에 추가해 주세요.</p><div class="row"><button class="btn wine" type="button" data-close>확인했어요</button></div>');
+  const isEdge=/Edg\//.test(ua),isWhale=/Whale/.test(ua),isSafari=/Safari/.test(ua)&&!/Chrome|Chromium|Edg|Whale/.test(ua),isFirefox=/Firefox/.test(ua);
+  let how;
+  if(isSafari)how='<ol><li>화면 위 메뉴에서 <b>파일 → Dock에 추가</b>를 누르세요.</li><li><b>추가</b>를 누르면 Dock과 Launchpad에 생겨요.</li></ol>';
+  else if(isFirefox)how='<p>Firefox는 사이트 설치를 지원하지 않아요. <b>Chrome</b>이나 <b>Edge</b>로 열면 버튼 한 번으로 바탕화면에 설치돼요.</p>';
+  else if(isEdge)how='<ol><li>오른쪽 위 <b>…</b> 메뉴 → <b>앱</b> → <b>이 사이트를 앱으로 설치</b>를 누르세요.</li><li>설치 후 뜨는 창에서 <b>바탕 화면에 고정</b>을 체크하세요.</li></ol>';
+  else if(isWhale)how='<ol><li>오른쪽 위 <b>⋮</b> 메뉴 → <b>가치플라워 설치</b>(또는 바로가기 만들기)를 누르세요.</li><li><b>바탕화면에 추가</b>를 체크하고 만들기를 누르세요.</li></ol>';
+  else how='<ol><li>주소창 오른쪽 끝의 설치 아이콘(모니터 모양)을 누르세요. 안 보이면 <b>⋮</b> 메뉴 → <b>전송, 저장, 공유</b> → <b>바로가기 만들기</b>.</li><li><b>창으로 열기</b>를 체크하고 <b>만들기</b>를 누르면 바탕화면에 생겨요.</li></ol>';
+  open(head+'<p>이미 설치했거나 브라우저가 자동 설치를 막은 경우 아래 방법으로 추가할 수 있어요.</p>'+how+'<div class="row"><button class="btn wine" type="button" data-close>확인했어요</button></div>');
 }
 // 외부 브라우저에서 ?install=1 로 열렸으면 설치 버튼을 크게 띄움(설치 창은 사용자의 탭 한 번이 필요)
 if(/[?&]install=1/.test(location.search)&&!standalone){addEventListener('load',()=>setTimeout(()=>{open(head+'<p>아래 버튼을 누르면 바로 바탕화면에 추가돼요.</p><div class="row"><button class="btn wine" type="button" id="goInst">바탕화면에 추가하기</button></div>');document.getElementById('goInst').onclick=()=>{close();install()}},600))}
