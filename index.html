@@ -243,6 +243,19 @@ section.band{padding:clamp(56px,8vw,110px) 0}
 .empty{grid-column:1/-1;text-align:center;padding:60px 0;color:var(--mute)}
 @media(max-width:1000px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:700px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.card .bd{padding:12px}.card h3{font-size:14px}.price b{font-size:16px}.shopbar{top:68px}.search{flex:1 1 100%}}
+
+/* 모바일: 상단 고정 영역 최소화 */
+@media(max-width:700px){
+  .nav .wrap{height:54px;gap:10px}
+  .logo{font-size:19px;gap:8px}.logo svg{width:24px;height:24px}.logo small{display:none}
+  .nav .call{padding:8px 14px;font-size:13px;margin-left:auto}
+  html{scroll-padding-top:104px}
+  .shopbar{display:contents}
+  .tabs{position:sticky;top:54px;z-index:20;background:var(--blush);margin:0 calc(-1*max(4vw,18px));padding:8px max(4vw,18px);gap:6px}
+  .tab{min-height:36px;padding:6px 14px;font-size:13px}
+  .search{display:inline-flex;width:calc(100% - 112px);vertical-align:middle;margin:10px 0 16px;min-height:42px}
+  .sort{width:104px;margin-left:8px;vertical-align:middle;min-height:42px}
+}
 </style>
 <section class="band" id="shop"><div class="wrap">
   <div class="head"><div><span class="kicker">SHOP</span><h2>전체 상품</h2><p>상품을 누르면 상세페이지에서 옵션 선택과 주문·결제를 할 수 있어요.</p></div></div>
