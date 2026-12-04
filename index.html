@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>가치플라워 | 화환·꽃바구니·화분 전국 배송</title>
+<meta name="description" content="축하화환, 근조화환, 동양란, 서양란, 관엽화분, 꽃바구니, 분재, 과일바구니를 전국으로 배송합니다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: 따뜻하고 화려한 플라워 부티크 / IDEA: 꽃집 쇼윈도와 리본 / PICTURE: 꽃 영상 히어로 + 실제 상품 사진
+   COLOUR: 와인 로즈 + 블러시 + 샴페인 골드 / TYPE: Gowun Batang + Noto Sans KR / LAYOUT: 히어로 → 카테고리 → 상황별 → 상품 → 영상 → 주문안내 */
+html,body{background:#1a0710}
+:root{--wine:#4a0f26;--wine2:#6d1838;--rose:#e8557a;--blush:#fbf1f2;--blush2:#f5e1e5;--gold:#c9a46a;--ink:#2a1219;--mute:#7b5c64;--line:rgba(74,15,38,.12);--ease:cubic-bezier(.22,1,.36,1)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;color:var(--ink);font:16px/1.6 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip;word-break:keep-all}
+main,footer{background:var(--blush)}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.serif{font-family:"Gowun Batang",serif}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(4vw,18px)}
+::selection{background:var(--rose);color:#fff}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:6px}
+.btn{display:inline-flex;align-items:center;gap:10px;border-radius:999px;padding:13px 26px;font-weight:500;font-size:15px;border:0;cursor:pointer;transition:transform .3s var(--ease),background .3s}
+.btn:hover{transform:translateY(-2px)}
+.btn svg{width:18px;height:18px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:var(--wine);color:#f6dfe5;font-size:13px}
+.top .wrap{display:flex;justify-content:space-between;gap:12px;padding-block:8px;flex-wrap:wrap}
+.top b{color:#fff;font-weight:500}
+@media(max-width:600px){.top .wrap a{display:none}}
+header.nav{position:sticky;top:0;z-index:50;background:rgba(26,7,16,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.08)}
+.nav .wrap{display:flex;align-items:center;gap:20px;height:68px}
+.logo{display:flex;align-items:center;gap:10px;color:#fff;font-family:"Gowun Batang",serif;font-size:22px;font-weight:700;white-space:nowrap}
+.logo svg{width:30px;height:30px}
+.logo small{display:block;font:400 11px "Noto Sans KR";color:#d9b3bf;letter-spacing:.02em}
+.menu{display:flex;gap:4px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+.menu::-webkit-scrollbar{display:none}
+.menu a{color:#f0d6dd;font-size:14px;padding:8px 12px;border-radius:999px;white-space:nowrap;transition:background .25s}
+.menu a:hover{background:rgba(255,255,255,.1);color:#fff}
+.nav .call{background:var(--rose);color:#fff;padding:10px 18px;font-size:14px;white-space:nowrap}
+@media(max-width:900px){.menu{display:none}.nav .call{margin-left:auto}}
+</style>
+<div class="top"><div class="wrap"><span>축하·근조화환부터 난·화분까지, <b>전국 배송</b></span><a href="tel:07077051310">고객센터 <b>070-7705-1310</b></a></div></div>
+<header class="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="가치플라워 홈">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><g fill="#e8557a"><ellipse cx="16" cy="9" rx="5" ry="7"/><ellipse cx="16" cy="9" rx="5" ry="7" transform="rotate(72 16 16)"/><ellipse cx="16" cy="9" rx="5" ry="7" transform="rotate(144 16 16)"/><ellipse cx="16" cy="9" rx="5" ry="7" transform="rotate(216 16 16)"/><ellipse cx="16" cy="9" rx="5" ry="7" transform="rotate(288 16 16)"/></g><circle cx="16" cy="16" r="3.6" fill="#c9a46a"/></svg>
+    <span>가치플라워<small>마음을 꽃으로 전합니다</small></span>
+  </a>
+  <nav class="menu" id="menu" aria-label="카테고리"></nav>
+  <a class="btn call" href="tel:07077051310">전화주문</a>
+</div></header>
+
+<style>
+.hero{position:relative;min-height:min(92vh,860px);display:flex;align-items:flex-end;overflow:hidden;color:#fff;background:#1a0710}
+.hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.85}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(26,7,16,.35) 0%,rgba(26,7,16,.1) 40%,rgba(26,7,16,.85) 100%),linear-gradient(90deg,rgba(26,7,16,.7),transparent 65%)}
+.hero .wrap{position:relative;z-index:2;width:100%;padding-block:clamp(90px,14vh,140px) clamp(48px,8vh,90px);display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:40px;align-items:end}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;padding:6px 14px 6px 6px;border-radius:999px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);font-size:13px;backdrop-filter:blur(8px)}
+.eyebrow i{font-style:normal;background:var(--gold);color:var(--wine);border-radius:999px;padding:3px 10px;font-weight:700;font-size:12px}
+.hero h1{font-family:"Gowun Batang",serif;font-weight:700;font-size:clamp(40px,6.4vw,84px);line-height:1.08;letter-spacing:-.03em;margin:22px 0 18px;text-wrap:balance}
+.hero h1 em{font-style:normal;color:#f7c9d5}
+.hero p.sub{font-size:clamp(16px,1.4vw,19px);color:rgba(255,255,255,.82);max-width:34rem;margin:0 0 30px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.btn.light{background:#fff;color:var(--wine)}
+.btn.glass{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.28);backdrop-filter:blur(8px)}
+.stack3{position:relative;height:420px}
+.stack3 a{position:absolute;width:62%;aspect-ratio:1;border-radius:28px;overflow:hidden;background:#fff;box-shadow:0 30px 60px rgba(0,0,0,.35);transition:transform .6s var(--ease)}
+.stack3 a img{width:100%;height:100%;object-fit:cover}
+.stack3 a span{position:absolute;left:12px;bottom:12px;background:rgba(74,15,38,.85);color:#fff;font-size:12px;padding:5px 11px;border-radius:999px}
+.stack3 a:nth-child(1){right:34%;top:40px;transform:rotate(-8deg)}
+.stack3 a:nth-child(2){right:0;top:0;transform:rotate(6deg);z-index:2}
+.stack3 a:nth-child(3){right:18%;bottom:0;transform:rotate(-2deg);width:50%;z-index:3}
+.stack3 a:hover{transform:rotate(0) scale(1.04);z-index:5}
+.stats{display:flex;gap:36px;margin-top:38px;flex-wrap:wrap}
+.stats b{display:block;font-family:"Gowun Batang",serif;font-size:30px;line-height:1}
+.stats span{font-size:13px;color:rgba(255,255,255,.65)}
+.rise{opacity:0;transform:translateY(24px);animation:rise .9s var(--ease) forwards}
+@keyframes rise{to{opacity:1;transform:none}}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.stack3{height:300px;max-width:420px}}
+</style>
+<section class="hero" id="top">
+  <!-- Seedance 2.0 영상 자리: 아래 src를 생성한 영상 주소로 바꾸면 됩니다 -->
+  <video id="heroVideo" autoplay muted loop playsinline preload="auto" poster="https://shop4.flowerbiz.co.kr/thumbnail/145410/500x500/0cb0a50c27328ea295a74aee86fda65e.png" src="https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260702_102608_5fa1187d-9ac6-44fb-82ab-54376200abc0.mp4"></video>
+  <div class="wrap">
+    <div>
+      <span class="eyebrow rise" style="animation-delay:.1s"><i>전국배송</i>개업 · 승진 · 결혼 · 조문까지 한 곳에서</span>
+      <h1 class="rise" style="animation-delay:.25s">말로 다 못한 마음,<br><em>꽃으로 화려하게</em></h1>
+      <p class="sub rise" style="animation-delay:.4s">축하화환과 근조화환, 동양란·서양란, 관엽화분, 꽃바구니까지. 원하는 상품을 고르면 받는 분께 정성껏 배송해 드립니다.</p>
+      <div class="cta rise" style="animation-delay:.55s">
+        <a class="btn light" href="#shop">상품 둘러보기 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn glass" href="tel:07077051310"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>070-7705-1310</a>
+      </div>
+      <div class="stats rise" style="animation-delay:.7s">
+        <div><b>8</b><span>카테고리</span></div>
+        <div><b id="statCount">129</b><span>엄선한 상품</span></div>
+        <div><b>49,000원~</b><span>축하·근조 3단화환</span></div>
+      </div>
+    </div>
+    <div class="stack3 rise" style="animation-delay:.5s" id="heroStack"></div>
+  </div>
+</section>
+
+<main>
+<style>
+section.band{padding:clamp(56px,8vw,110px) 0}
+.head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:36px;flex-wrap:wrap}
+.head h2{font-family:"Gowun Batang",serif;font-size:clamp(30px,3.6vw,46px);line-height:1.12;letter-spacing:-.02em;margin:0;color:var(--wine);text-wrap:balance}
+.head p{margin:8px 0 0;color:var(--mute);max-width:36rem}
+.kicker{color:var(--rose);font-weight:700;font-size:14px;margin-bottom:8px;display:block}
+.cats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.cat{position:relative;border-radius:26px;overflow:hidden;background:#fff;aspect-ratio:4/5;box-shadow:0 10px 30px rgba(74,15,38,.08);transition:transform .5s var(--ease),box-shadow .5s}
+.cat:hover{transform:translateY(-6px);box-shadow:0 24px 50px rgba(74,15,38,.18)}
+.cat img{width:100%;height:78%;object-fit:cover;transition:transform .8s var(--ease)}
+.cat:hover img{transform:scale(1.06)}
+.cat .lab{position:absolute;inset:auto 0 0;height:22%;display:flex;align-items:center;justify-content:space-between;padding:0 20px;background:#fff}
+.cat b{font-family:"Gowun Batang",serif;font-size:19px;color:var(--wine)}
+.cat small{color:var(--mute);font-size:13px}
+.cat .arr{width:34px;height:34px;border-radius:50%;background:var(--blush2);display:grid;place-items:center;color:var(--wine);transition:background .3s,color .3s,transform .3s}
+.cat:hover .arr{background:var(--rose);color:#fff;transform:rotate(-45deg)}
+@media(max-width:900px){.cats{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.cat b{font-size:16px}.cat .lab{padding:0 12px}.cat .arr{display:none}}
+</style>
+<section class="band" id="category"><div class="wrap">
+  <div class="head"><div><span class="kicker">CATEGORY</span><h2>어떤 꽃을 찾으시나요?</h2><p>기쁜 날과 슬픈 날, 감사한 날까지. 상황에 맞는 상품을 카테고리별로 모았습니다.</p></div></div>
+  <div class="cats" id="cats"></div>
+</div></section>
+
+<style>
+.occ{background:var(--wine);color:#fff;border-radius:40px;margin:0 max(2vw,10px);padding:clamp(44px,6vw,80px) 0;position:relative;overflow:hidden}
+.occ::after{content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;border:1px solid rgba(201,164,106,.35)}
+.occ .head h2{color:#fff}.occ .head p{color:#e6c3cd}
+.occs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;position:relative;z-index:1}
+.oc{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:24px;padding:26px 22px;transition:background .3s,transform .4s var(--ease)}
+.oc:hover{background:rgba(255,255,255,.12);transform:translateY(-4px)}
+.oc .ic{width:48px;height:48px;border-radius:14px;background:rgba(232,85,122,.2);display:grid;place-items:center;margin-bottom:18px;color:#f7c9d5}
+.oc .ic svg{width:24px;height:24px}
+.oc h3{font-family:"Gowun Batang",serif;font-size:21px;margin:0 0 6px}
+.oc p{margin:0 0 16px;color:#e6c3cd;font-size:14px}
+.oc .tags{display:flex;flex-wrap:wrap;gap:6px}
+.oc .tags button{font:inherit;font-size:13px;color:#fff;background:transparent;border:1px solid rgba(201,164,106,.6);border-radius:999px;padding:5px 12px;cursor:pointer;transition:background .25s}
+.oc .tags button:hover{background:var(--gold);color:var(--wine)}
+@media(max-width:900px){.occs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.occs{grid-template-columns:1fr}}
+</style>
+<section class="occ"><div class="wrap">
+  <div class="head"><div><span class="kicker" style="color:var(--gold)">OCCASION</span><h2>상황별로 고르기</h2><p>무엇을 보내야 할지 고민될 때, 자리에 맞는 상품을 추천해 드려요.</p></div></div>
+  <div class="occs" id="occs"></div>
+</div></section>
+
+<style>
+.shopbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:26px;position:sticky;top:68px;z-index:20;background:var(--blush);padding:12px 0}
+.tabs{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;flex:1 1 520px;scroll-snap-type:x mandatory}
+.tabs::-webkit-scrollbar{display:none}
+.tab{font:inherit;font-size:14px;white-space:nowrap;scroll-snap-align:start;border:1px solid var(--line);background:#fff;color:var(--ink);padding:10px 18px;border-radius:999px;cursor:pointer;transition:all .25s;min-height:44px}
+.tab[aria-selected=true]{background:var(--wine);border-color:var(--wine);color:#fff}
+.tab span{opacity:.6;margin-left:4px;font-size:12px}
+.search{flex:0 1 280px;display:flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:0 16px;min-height:44px}
+.search svg{width:18px;height:18px;color:var(--mute);flex:none}
+.search input{border:0;outline:0;font:inherit;font-size:16px;background:transparent;width:100%;color:var(--ink)}
+.sort{font:inherit;font-size:14px;border:1px solid var(--line);background:#fff;border-radius:999px;padding:0 14px;min-height:44px;color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
+.card{background:#fff;border-radius:24px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 6px 22px rgba(74,15,38,.06);transition:transform .45s var(--ease),box-shadow .45s;animation:fade .6s var(--ease) both}
+@keyframes fade{from{opacity:0;transform:translateY(14px)}}
+.card:hover{transform:translateY(-6px);box-shadow:0 22px 44px rgba(74,15,38,.16)}
+.card .ph{position:relative;aspect-ratio:1;background:#fff;overflow:hidden}
+.card .ph img{width:100%;height:100%;object-fit:cover;transition:transform .7s var(--ease)}
+.card:hover .ph img{transform:scale(1.06)}
+.badge{position:absolute;left:12px;top:12px;font-size:11px;font-weight:700;padding:4px 10px;border-radius:999px;background:var(--rose);color:#fff}
+.badge.hot{background:#ff8a3d}
+.dlv{position:absolute;right:12px;top:12px;font-size:11px;padding:4px 10px;border-radius:999px;background:rgba(74,15,38,.85);color:#fff}
+.card .bd{padding:16px 18px 20px;display:flex;flex-direction:column;gap:4px;flex:1}
+.card .code{font-size:12px;color:var(--mute)}
+.card h3{font-size:16px;font-weight:500;margin:0;line-height:1.4;color:var(--ink)}
+.price{margin-top:auto;padding-top:10px;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.price b{font-size:19px;color:var(--wine);white-space:nowrap}
+.price s{font-size:13px;color:#a8939a;white-space:nowrap}
+.price .off{font-size:13px;font-weight:700;color:var(--rose);white-space:nowrap}
+.go{display:flex;justify-content:space-between;align-items:center;font-size:13px;color:var(--rose);font-weight:500;margin-top:10px;padding-top:12px;border-top:1px dashed var(--line)}
+.empty{grid-column:1/-1;text-align:center;padding:60px 0;color:var(--mute)}
+@media(max-width:1000px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:700px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.card .bd{padding:12px}.card h3{font-size:14px}.price b{font-size:16px}.shopbar{top:68px}.search{flex:1 1 100%}}
+</style>
+<section class="band" id="shop"><div class="wrap">
+  <div class="head"><div><span class="kicker">SHOP</span><h2>전체 상품</h2><p>상품을 누르면 상세페이지에서 옵션 선택과 주문·결제를 할 수 있어요.</p></div></div>
+  <div class="shopbar">
+    <div class="tabs" id="tabs" role="tablist" aria-label="상품 카테고리"></div>
+    <label class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" placeholder="상품명 검색 (예: 호접, 3단)" aria-label="상품명 검색"></label>
+    <select class="sort" id="sort" aria-label="정렬"><option value="">추천순</option><option value="low">낮은 가격순</option><option value="high">높은 가격순</option></select>
+  </div>
+  <div class="grid" id="grid"></div>
+</div></section>
+
+<style>
+.vids{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:18px}
+.vid{position:relative;border-radius:28px;overflow:hidden;aspect-ratio:9/12;background:var(--wine)}
+.vid:first-child{aspect-ratio:auto}
+.vid video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.vid::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 50%,rgba(26,7,16,.8))}
+.vid .cap{position:absolute;left:22px;right:22px;bottom:20px;z-index:2;color:#fff}
+.vid .cap b{font-family:"Gowun Batang",serif;font-size:22px;display:block}
+.vid .cap span{font-size:13px;color:#f0d6dd}
+@media(max-width:800px){.vids{grid-template-columns:1fr 1fr}.vid:first-child{grid-column:1/-1;aspect-ratio:16/10}}
+</style>
+<section class="band" id="film" style="padding-top:0"><div class="wrap">
+  <div class="head"><div><span class="kicker">FLOWER FILM</span><h2>꽃이 전하는 순간들</h2><p>계절마다 가장 아름다운 꽃으로 정성껏 준비합니다.</p></div></div>
+  <!-- Seedance 2.0 영상 자리: 각 video의 src를 생성한 영상 주소로 바꾸면 됩니다 -->
+  <div class="vids">
+    <div class="vid"><video autoplay muted loop playsinline preload="metadata" src="https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20261029_084141_6ac02cf2-9847-4e03-9a9c-81a4ec81dd93.mp4"></video><div class="cap"><b>가장 순수한 축하</b><span>새로운 시작을 응원하는 꽃</span></div></div>
+    <div class="vid"><video autoplay muted loop playsinline preload="metadata" src="https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260701_083907_581a119a-89b7-4c9f-a6ef-560625e0086f.mp4"></video><div class="cap"><b>조용한 위로</b><span>마음을 담아 보내는 추모</span></div></div>
+    <div class="vid"><video autoplay muted loop playsinline preload="metadata" src="https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260330_153826_e9005cf7-a1c7-4c7d-886f-fea22d644a9c.mp4"></video><div class="cap"><b>싱그러운 공간</b><span>오래 함께하는 관엽·화분</span></div></div>
+  </div>
+</div></section>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;counter-reset:s}
+.step{background:#fff;border-radius:26px;padding:30px 26px;border:1px solid var(--line)}
+.step .n{width:44px;height:44px;border-radius:50%;background:var(--blush2);color:var(--wine);display:grid;place-items:center;font-family:"Gowun Batang",serif;font-weight:700;font-size:18px;margin-bottom:16px}
+.step h3{font-family:"Gowun Batang",serif;font-size:21px;margin:0 0 6px;color:var(--wine)}
+.step p{margin:0;color:var(--mute);font-size:15px}
+.callbox{margin-top:22px;border-radius:30px;padding:clamp(28px,4vw,46px);background:linear-gradient(120deg,var(--wine),var(--wine2));color:#fff;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.callbox h3{font-family:"Gowun Batang",serif;font-size:clamp(24px,3vw,34px);margin:0}
+.callbox p{margin:6px 0 0;color:#f0d6dd}
+@media(max-width:800px){.steps{grid-template-columns:1fr}}
+</style>
+<section class="band" id="guide" style="padding-top:0"><div class="wrap">
+  <div class="head"><div><span class="kicker">HOW TO ORDER</span><h2>주문은 이렇게 간단해요</h2></div></div>
+  <div class="steps">
+    <div class="step"><div class="n">1</div><h3>상품 고르기</h3><p>카테고리나 상황별 추천에서 마음에 드는 상품을 눌러 주세요.</p></div>
+    <div class="step"><div class="n">2</div><h3>주문서 작성</h3><p>상세페이지에서 받는 분, 배송지, 배송 일시, 리본 문구를 입력하고 결제합니다.</p></div>
+    <div class="step"><div class="n">3</div><h3>정성껏 배송</h3><p>주문하신 상품을 받는 분께 직접 배송해 드립니다.</p></div>
+  </div>
+  <div class="callbox"><div><h3>급하게 보내야 하신다면, 전화 한 통이면 됩니다</h3><p>상품 선택부터 리본 문구까지 전화로 바로 도와드려요.</p></div><a class="btn light" href="tel:07077051310">070-7705-1310 전화주문</a></div>
+</div></section>
+</main>
+
+<style>
+footer{border-top:1px solid var(--line);padding:44px 0 90px;color:var(--mute);font-size:13px}
+footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+footer b{color:var(--wine);font-family:"Gowun Batang",serif;font-size:18px}
+.fab{position:fixed;right:18px;bottom:18px;z-index:60;width:58px;height:58px;border-radius:50%;background:var(--rose);color:#fff;display:grid;place-items:center;box-shadow:0 12px 30px rgba(232,85,122,.45);animation:pulse 2.4s infinite}
+.fab svg{width:24px;height:24px}
+@keyframes pulse{0%,100%{box-shadow:0 12px 30px rgba(232,85,122,.45),0 0 0 0 rgba(232,85,122,.5)}50%{box-shadow:0 12px 30px rgba(232,85,122,.45),0 0 0 14px rgba(232,85,122,0)}}
+</style>
+<footer><div class="wrap">
+  <div><b>가치플라워</b><p style="margin:8px 0 0"><a href="tel:07077051310">고객센터 070-7705-1310</a> (전화주문 가능)<br>주문·결제는 제휴 꽃배달 쇼핑몰(flowerbiz) 상세페이지에서 안전하게 진행됩니다.</p></div>
+  <div style="max-width:30rem"><p style="margin:0">상품 이미지와 가격은 제휴 쇼핑몰 기준이며, 상세페이지의 가격·옵션·배송 가능 지역이 우선합니다.</p><p style="margin:8px 0 0">© 가치플라워</p></div>
+</div></footer>
+<a class="fab" href="tel:07077051310" aria-label="전화주문 070-7705-1310"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></a>
+
+<script>
+{
+const REF='agencyid=sky2003x';
+const BASE='https://shop4.flowerbiz.co.kr';
+const pURL=id=>`${BASE}/products/${id}?${REF}`;
+const img=s=>{const [n,h]=s.split('/');return `${BASE}/thumbnail/${n}/500x500/${h}`};
+// [카테고리ID, 이름, 대표이미지(uploaded-files), 설명, 상품들 "id|이미지|코드|이름|판매가|정가|배지|배송"]
+const CATS=[
+['10F94A','축하화환','146199','개업·승진·결혼식',`41143|146166/b61815281f788b014b22ff0fa8a0f2d6.png|d-0001kb|축하3단|49000|100000
+41144|147272/e656caa707b6084f4b83c08b745c5236.png|d-0002kb|축하3단화환|59000|110000
+39123|138622/7bd729e14ce0dacc78a4865205d6a3a9.png|d-0098|축하3단[대]|130000|150000
+39093|138532/4da4344c1c190ab695fb4d65e0d7a9c7.png|d-0069|축하화환[고급]|140000|160000
+39122|138619/24bfef5d26a00502d5c805e9ffc1a232.png|d-0097|축하3단화환[특대]|150000|170000
+39096|138541/22378a01f45317ebc3cf0d213701fd1d.png|d-0072|축하3단화환[왕특대]|180000|200000
+40555|141973/43b53c33d5f84b50cf6f21e13329b087.png|d-5058|축하4단화환|150000|175000
+39109|138580/fe6a698e222c6cf8d763b6759e0b7717.png|d-0081|축하4단화환[특대]|200000|220000
+39110|138583/a9f49428994312a40546e2ae0b6dc2f1.png|d-0082|축하5단화환[기본]|200000|220000
+39104|138565/5f340a60029380d37a1e8a6bfa5c1f28.png|d-0061|축하5단화환[특대]|250000|275000
+40554|141970/c0f3c7f44848166ecb4adf7166c36300.png|d-5052|축하장미오브제|300000|330000||수도권 일부배송
+38461|136684/914123c1e7969e421e4a864930a09e6f.jpg|f-0005|축하쌀화환1호-10kg|100000|110000
+38463|136688/05ef4d933265351c353c052a99c75e66.jpg|f-0007|축하쌀화환2호-20kg|145000|160000
+38465|136692/8f7ac69355e68ed28661180e31b62267.jpg|f-0009|축하쌀화환3호-30kg|190000|209000`],
+['10F886','근조화환','146200','장례식장·추모',`41147|146184/70ebf677663e47a5e22899b3dbf1ae43.png|e-0001kb|근조3단|49000|100000
+41148|146190/e1c3bd25286edb985912ac0e1aa6b8d8.png|e-0002kb|근조3단화환|59000|110000
+39042|138379/37b94213fb8987b642dc3480bcaf4b48.png|e-0080|근조3단화환[대]|130000|143000
+39041|138376/04ed45da9287664f29972f18ad3ab0b8.png|e-0067|근조3단[고급]|140000|154000
+39047|138394/924f6863003460498d63fd5e23019ac6.png|e-5020|근조3단화환[특대]|150000|170000
+39046|138391/d05c29c0c4d443a20fd45cbceadc013b.png|e-0069|근조3단[왕특대]|180000|200000
+39077|138484/a85ba080d27fa6eb733545ed4688f40c.png|e-0058|근조4단화환|150000|170000
+39082|138499/6ff77dfde88fbea2f126c03ff8954b6f.png|e-0060|근조5단화환|200000|220000
+39055|138418/c8288f261f1e1d7335063fe9648fb778.png|e-5028|근조바구니|50000|65000
+39057|138424/faf28495fe269df906c16daea57f947c.png|e-0073|근조바구니[특]|70000|90000
+39065|138448/a6bba5fb3d3ee4e21c5ac2cbc8b94130.png|e-0075|근조스탠드1단|80000|100000
+39068|138457/fc7aaf3f75c598856ae1109faf06aab1.png|e-0076|근조스탠드2단|123000|150000
+38462|136686/227d7db51b45ce98d16ecdcdde7ff173.jpg|f-0006|근조쌀화환1호-10kg|100000|110000
+38464|136690/5e8b9797e7ad7fbcb3e328b674202655.jpg|f-0008|근조쌀화환2호-20kg|145000|160000
+38466|136694/0f4dc1baf018cb4e906121b044e7ff07.jpg|f-0010|근조쌀화환3호-30kg|190000|209000`],
+['10FB84','동양란','146201','승진·취임·감사',`38291|145686/924ee34a8bf0a6b2fba975617f6fc3fc.png|g-0030|철골소심|50000|60000
+40500|145580/d6548018af2adb6deb632e0bc431eb23.png|3-d156|황룡금|90000|100000
+41031|145197/d55b2b6a3c25e53fa2d3e4f4cdb3334e.png|g-0096|동양란(총높이 약60cm내외)|99000|109000|BEST
+40494|145587/c708b1fe0f461e690573be05eb7425de.png|3-d1542|태평양|104500|110000
+41022|145108/6fc2c6c74f8cde43fc30d378e0aa502b.png|g-0094|금기 도자기(총높이 약60cm)|90000|100000
+40992|144862/267bae333f36fdb5820dee195136fe5c.png|g-0092|감사의 마음 (총높이 약55cm)|52900|55600|BEST
+38281|145676/1c5ed72df298386975490b13c1627ed9.png|g-0020|동양란 투각|140000|
+38293|145696/f5ded8dbb1e034562a1cbb4d31b80af7.png|g-0032|태양금(투각분)|150000|
+40492|145573/5846808a682f3b9e39ba723f85f102b3.png|3-d151|금기[스페셜]|126000|140000
+38850|145631/d8fc21af1bb6afd79c3811621f9de8d4.png|g-0043|황룡금|135000|150000
+38282|135880/17ebfb01fda5426c79b0d2527ae70114.jpg|g-0021|소심|95000|100000
+40491|145566/d685601e41362898d8c44d57a656281b.png|3-d150|철골소심|60000|66000
+38299|145719/13e8807c5b68e12ca16849e3f57319a0.png|g-0038|태양금(투각분)|210000|231000
+38280|135873/372a1bff4bed4cc40347aa75ec6fa810.jpg|g-0019|동양란|120000|132000
+41099|145888/e70cc5919a4355b598a85f08cce63141.png|g-0083|황룡금 투각(총높이 약65cm내외)|100000|110000
+38296|145711/efda742ca564aeb03f2e829e7e9f8d91.png|g-0035|환희(도자기분)|140000|
+38297|145715/afb652ee838f8bafb325f9156314b095.png|g-0036|환희(도자기분)|160000|176000|BEST
+38301|145724/fa817de133c1e5b6b7ed5a108545f67a.png|g-0040|황룡관|153000|170000
+38295|145706/308dcf5539d19f810cbb10d7cd86dfd4.png|g-0034|환희|90000|100000
+38263|145597/389ee79c8593f37b5fb210bb603f28c1.png|g-0002|금기|162000|180000`],
+['10FD54','서양란','146202','개업·생일·기념일',`40945|144504/3e0d56ab36465552ac12409b56ab7261.png|h-0446|만천홍 검정원형(총높이 약39cm)|100000||HOT
+40939|144460/da0b304b42e7d61e473888461c687343.png|h-0456|핑크호접 (총높이 약70cm)|140000|154000|BEST
+40941|144472/97f2214b84003c92fb490052f15fc2d1.png|h-0455|감사의 마음/호접란(총높이 약50cm내외)|120000|
+38381|145770/68e54da57742d107a6196379697afc67.png|h-0078|포츈|110000|121000
+38363|145768/37149f9f08c8954e9a1b86e47f8da839.png|h-0060|웨딩|150000|165000
+40983|144799/dc01c2c41dbd5919effbe6a9e4067229.png|h-0473|만천홍 흰색원형(총높이 약65cm)|155000|170000
+40940|144465/1dcc83df40b5af73ff756eb0fc23ee0f.png|h-0454|싱그러운 호접란(검정/총높이 약50cm내외)|90000|99000|BEST
+40970|144716/5ae7beb055f147f1241e95ce050c0395.png|h-0472|핑크호접 흰색(총높이 약65cm)|145000|160000
+41025|145139/9b50f055671b187a2ef3407de948c55d.png|h-0476|핑크호접 흰색(총높이 약70cm)|140000|155000
+38323|145761/0ca9c1dda5e628509d7adc8e404c8f95.png|h-0020|만천홍|70000|
+40969|144710/c821a2fd34ea33c24602d0dabe04141c.png|h-0471|엘레강스 검정(총높이 약52cm)|145000|160000
+40942|144479/b310b50704fbb05c805974ee19e136ba.png|h-0449|선셋 (총높이 약70cm)|140000|154000|BEST
+41027|145157/b4ea23c2ece0d41f4a5880d26f27694d.png|h-0477|핑크호접 회색(총높이 약65cm내외)|110000|120000
+41032|145206/f3ec34d4e18535a5a7c40a237c0d0cb0.png|h-0478|기쁨의 선물/호접란(총높이 약50cm내외)|100000|110000
+41021|145097/da541b74ae893c6664bb67f8025ca2c7.png|h-0475|금공주 검정원형(총높이 약50cm)|120000|132000|BEST
+38398|145772/e1e2797e22ccb799d3cc862830a53399.png|h-0095|호접(핑크)|140000|
+38336|145762/f7dce4e5972b983319b071bc3cfe9a75.png|h-0033|만천홍|160000|
+38352|145765/579c17a48b228ba28f7c1108d702fc30.png|h-0049|에버나잇|140000|
+38350|145764/694edb224358e8c2a4d16b7995d2d972.png|h-0047|애플파이|130000|143000
+38307|145760/b286da98837fb735847bfd73a7979cae.png|h-0004|그린스마일|180000|`],
+['10F0B6','관엽(화분)','146203','개업·이사·사무실',`41073|145531/4e9e77c3968b1e76d7d18e948cae4f4d.png|i-0521|탁상용 스투키 (총 높이 40cm 내외)|50000|
+40935|144423/1ee809aa908cc294b016a3ff52186dac.png|i-0399|뱅갈고무나무 (흰색원형화분)|110000|130000
+41072|145526/8fa1eb0b943af7185de48a26f54e8f28.png|i-0520|탁상용 금전수 (총 높이 40cm 내외)|50000|
+41028|145166/fad8be65d9e5eb1d835ecdd34a1bd2c2.png|i-0516|이레카야자 흰색(총높이 약160cm)|120000|140000
+40931|144394/f12ce3c3e209d66563bd3220dd9d82a7.png|i-0403|녹보수 (총높이 약136cm)|105000|120000
+40896|144114/2a09215eac2671623387ed5e282c0a56.png|i-0457|황금죽 미니(총높이 약65cm)|60000|70000
+41018|145073/71ea325d68c9676c78fbe8eacb5d9bc0.png|i-0505|행운목 흰색원형(총높이 약200cm)|220000|240000
+40963|144661/1b379ea6a9486fdd31c13796787d7446.png|i-0475|황금죽 흰색원형(총높이 약 160cm)|112000|130000
+40933|144408/e93ec5af882f78d01b259ce6099fc2c6.png|i-0401|금전수 (총높이 약105cm)|105000|120000|HOT
+40976|144738/b11b05b7744c7335e752366d1dcd71c8.png|i-0476|여인초 흰색롱분(총높이 약130cm)|105000|120000
+41015|145049/689b37b0fff49e40102d68e33a8a1f6b.png|i-0502|파키라 흰색사각(총높이 약 125~150cm)|110000|130000
+40956|144603/2a1c698e2e878b80579f9b7eec8a7d4e.png|i-0468|스투키 검정사각(총높이 약95cm)|108000|120000
+40921|144320/41bfe4cdf93438c03561e495cbc9894b.png|i-0414|여인초 (총높이 약150cm)|130000|150000
+40996|144889/d114940a4b296dcbea659828f5413fd3.png|i-0492|크로톤 흰색원형(총높이 약90cm)|55000|60000
+40997|144894/7f52a2fa0a67a11902efc856685da6e0.png|i-0493|크로톤 흰색원형(총높이 약135cm)|120000|140000
+41011|145012/72be1f59af70fcd860373d83722e5719.png|i-0498|떡갈고무나무 (총높이 약50cm)|55800|62000
+40995|144884/032724574bdf74401e7be2f598686367.png|i-0491|크로톤 흰색원형(총높이 약135cm)|140000|160000
+40981|144781/5ea1c761c62307c1fc6041a3189ededd.png|i-0481|녹보수 흰색원형(총높이 약170cm)|148000|165000
+40980|144772/d5041ee097645f06d689fce1dccda2b2.png|i-0480|녹보수 흰색사각(총높이 약110cm)|110000|130000
+40994|144876/c0501325eda10c88f9f6a3848bda594c.png|i-0490|크로톤 회색사각(총높이 약110cm)|99000|110000`],
+['10F2B1','꽃바구니/다발','146204','생일·기념일·병문안',`41060|145430/b15bfdc7abf14a8fdcd18a7933ee7509.png|a-0279|혼합바구니 (총높이 약35cm)|60000|70000
+41034|145226/49b7a8d7b1a3e801470d0292b97af2ff.png|a-0260|혼합바구니 (가로 약15cm)|60000|70000
+41068|145498/9d613ef535829366cf74893f02ff32ca.png|a-0285|혼합바구니 (총높이 약35cm)|63000|69200
+41048|145331/b708f85c768788e880f5e18596ff39ee.png|a-0270|핑크혼합바구니 (총높이 약35cm)|60000|66200|BEST
+41046|145315/dc12a3768e531fdfbf069e2b2c8a45a5.png|b-0067|대형꽃다발 (총높이 약80cm)|160000|190000
+41055|145385/1601915cfe37f67acc0e064e926625db.png|a-0274|수국혼합 바구니 (총높이 약45cm)|120000|132000
+41058|145410/0cb0a50c27328ea295a74aee86fda65e.png|a-0277|핑크수국 바구니 (총높이 약60cm)|130000|150000
+41041|145280/69b79296db412d1b615e32d4ee66e5fe.png|a-0267|혼합바구니 (총높이 약35cm내외)|60000|70000
+41057|145403/7e6caaebe66fce2f69c97ac35cf26da7.png|a-0276|노랑장미 혼합 (총높이 약40cm)|65000|75000
+41053|145370/6a6c91d209b05ea5523e66952f8d704a.png|a-0273|핑크 혼합바구니 (총높이 약35cm)|65000|75000
+41035|145234/87d308e908fee7a533527ec36926785a.png|a-0261|핑크혼합 (총높이 약40cm내외)|70000|80000
+41050|145348/17ad296756ce8267eaa47c0bbce13e89.png|a-0272|퍼플 혼합바구니 (총높이 약35cm)|65000|75000
+41049|145340/d10c4edbcd03552668fe63f71d4a1479.png|a-0271|붉은 혼합바구니 (총높이 약40cm)|75000|82200|BEST
+41040|145271/ecfe221022baebfbdab041f294be9e81.png|a-0266|블루수국 혼합 (총높이 약35cm)|70000|80000
+41036|145242/bd915db956e3d37ab140199e9c66317a.png|a-0262|핑크수국 (총높이 약30cm)|75000|85000
+40526|141897/6566a9f92d5ade688080efa7c37844c6.png|a-0134|어울림|60000|70000
+41067|145490/3abce6f025381b2af3189415e003b4b9.png|a-0284|장미혼합 바구니 (총높이 약40cm)|65000|75000
+40517|141871/94577488307d53b786b02e01d39452f6.png|a-0125|따스한햇살|55000|65000
+40531|141911/9263c1e8c36ee5ec6a24d771512f6ca4.png|a-0139|사랑의맹세|89000|99000
+40545|149342/4a04ad8809a397c6381eff4aff865aae.png|a-0154|좋은날|79000|89000`],
+['10F93D','분재','146205','취임·장수·소장',`40828|143567/b467d9cf2eb1a079240468446a30978d.png|i-0273|인삼팬더|50000|60000
+38257|135763/c5337b4a770091d8497da24185c08f65.jpg|j-0031|해송(분재)|225000|250000
+38249|135725/2c2dc678018b2dfb77a4b7ce6d59e818.jpg|j-0023|진백(분재)|155000|175000
+38255|135753/9ee02f2a02b6a7aff178c032aca4542d.jpg|j-0029|해송(분재)|270000|300000
+38848|137607/bfc6e1382506f74146d8d97ee6a2b2d4.jpg|j-0037|진백|250000|280000
+38849|137612/df8053de940366bac8d00b57f039f9f9.jpg|j-0038|해송분재|270000|300000
+38251|135734/6610a9df8b76b17d557adfa9f417082e.jpg|j-0025|진백(분재)|225000|250000
+38252|135739/cdbaff7a4da42d7690ccb84e0cf75abb.jpg|j-0026|진백(청자)|155000|175000
+38162|135292/322dc8f40eb4edcdc49b0a54092c097c.jpg|i-0124|청자해송|170000|190000
+38243|135696/c494d15963d613bb87ead8619e8e4574.jpg|j-0017|도자기해송|230000|250000
+38258|135768/10adef4b7dfd2e5b2098a403f71427fb.jpg|j-0032|해송(청자)|180000|200000
+38259|135773/497e20f3859c06a5f6af9e07b93a3abe.jpg|j-0033|해송(청자)|225000|250000
+38253|135744/4a0c656374e6a4799297f13ce8efb215.jpg|j-0027|진백(청자)|270000|300000
+38250|135729/c6e12594094f9cd156dc3cd58d27e8c2.jpg|j-0024|진백(분재)|190000|210000
+39562|139582/855d8db3b77534842c7bd06893133cf8.jpg|E2i64|해송|230000|260000
+38240|135681/a80ecd92ca0319cb1e7d740a77f30c98.jpg|j-0014|해송|320000|350000`],
+['10F66E','과일바구니','146206','명절·감사·병문안',`41117|145989/cccdef45b4e6e14c8b8fd8bd48515808.png|q-0006|과일바구니|140000|160000||수도권배송
+41120|146002/00bc498c7ae65ca1e1cc4957283dbfa7.png|q-0007|과일바구니|170000|190000||수도권배송
+41121|146011/5d548eac5ad9ae08e043dd65b547d4a4.png|q-0008|과일바구니|200000|220000||수도권배송
+41122|146013/804de791900b86244d5296d6ce5399a5.png|q-0009|과일바구니|120000|140000||수도권배송`]
+];
+const ALL=[];
+CATS.forEach(([cid,cname,,,rows],ci)=>rows.trim().split('\n').forEach((r,i)=>{const [id,im,code,name,p,o,badge,dlv]=r.split('|');ALL.push({id,img:img(im),code,name,p:+p,o:o?+o:0,badge:badge||'',dlv:dlv||'',cid,cname,ci,i})}));
+const won=n=>n.toLocaleString('ko-KR')+'원';
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const arrow='<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
+
+document.getElementById('statCount').textContent=ALL.length;
+document.getElementById('menu').innerHTML=CATS.map(([cid,n])=>`<a href="#shop" data-cat="${cid}">${n}</a>`).join('');
+document.getElementById('cats').innerHTML=CATS.map(([cid,n,u,d,rows])=>`<a class="cat" href="#shop" data-cat="${cid}"><img loading="lazy" src="${BASE}/uploaded-files/download/${u}" alt="${n}"><div class="lab"><div><b>${n}</b><br><small>${d} · ${rows.trim().split('\n').length}개</small></div><span class="arr">${arrow}</span></div></a>`).join('');
+
+const pick=ids=>ids.map(id=>ALL.find(x=>x.id===id)).filter(Boolean);
+document.getElementById('heroStack').innerHTML=pick(['40939','41058','39096']).map(x=>`<a href="${pURL(x.id)}" target="_blank" rel="noopener"><img src="${x.img}" alt="${esc(x.name)}"><span>${esc(x.name)} · ${won(x.p)}</span></a>`).join('');
+
+const OCC=[
+ ['개업·승진 축하','새 출발을 화려하게 응원하세요.','<path d="M12 2v4M12 18v4M4.9 4.9l2.8 2.8M16.3 16.3l2.8 2.8M2 12h4M18 12h4M4.9 19.1l2.8-2.8M16.3 7.7l2.8-2.8"/>',[['축하화환','10F94A'],['서양란','10FD54'],['관엽(화분)','10F0B6']]],
+ ['조문·추모','정중하게 애도의 마음을 전하세요.','<path d="M12 21s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.6-7 10-7 10z"/>',[['근조화환','10F886']]],
+ ['생일·기념일','사랑하는 사람에게 설렘을 선물하세요.','<path d="M20 12v10H4V12M2 7h20v5H2zM12 22V7M12 7H7.5a2.5 2.5 0 1 1 0-5C11 2 12 7 12 7zM12 7h4.5a2.5 2.5 0 1 0 0-5C13 2 12 7 12 7z"/>',[['꽃바구니/다발','10F2B1'],['서양란','10FD54']]],
+ ['취임·감사','품격 있는 선물로 감사를 표현하세요.','<path d="M12 2l3 6.5 7 .9-5.1 4.9 1.3 7L12 18l-6.2 3.3 1.3-7L2 9.4l7-.9z"/>',[['동양란','10FB84'],['분재','10F93D'],['과일바구니','10F66E']]]
+];
+document.getElementById('occs').innerHTML=OCC.map(([t,d,ic,tags])=>`<div class="oc"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">${ic}</svg></div><h3>${t}</h3><p>${d}</p><div class="tags">${tags.map(([n,c])=>`<button type="button" data-cat="${c}">${n}</button>`).join('')}</div></div>`).join('');
+
+let cur='all';
+const tabs=document.getElementById('tabs'),grid=document.getElementById('grid'),q=document.getElementById('q'),sort=document.getElementById('sort');
+tabs.innerHTML=[['all','전체',ALL.length],...CATS.map(([c,n,,,r])=>[c,n,r.trim().split('\n').length])].map(([c,n,k])=>`<button class="tab" role="tab" data-tab="${c}" aria-selected="${c===cur}">${n}<span>${k}</span></button>`).join('');
+function render(){
+  const s=q.value.trim().toLowerCase();
+  let list=ALL.filter(x=>(cur==='all'||x.cid===cur)&&(!s||x.name.toLowerCase().includes(s)||x.code.toLowerCase().includes(s)||x.cname.includes(s)));
+  if(sort.value==='low')list=[...list].sort((a,b)=>a.p-b.p);
+  if(sort.value==='high')list=[...list].sort((a,b)=>b.p-a.p);
+  grid.innerHTML=list.length?list.map((x,k)=>{const off=x.o>x.p?Math.round((1-x.p/x.o)*100):0;return `<a class="card" href="${pURL(x.id)}" target="_blank" rel="noopener" style="animation-delay:${Math.min(k,12)*40}ms"><div class="ph"><img loading="lazy" src="${x.img}" alt="${esc(x.name)}">${x.badge?`<span class="badge ${x.badge==='HOT'?'hot':''}">${x.badge}</span>`:''}${x.dlv?`<span class="dlv">${x.dlv}</span>`:''}</div><div class="bd"><span class="code">${esc(x.cname)} · ${esc(x.code)}</span><h3>${esc(x.name)}</h3><div class="price">${off?`<span class="off">${off}%</span>`:''}<b>${won(x.p)}</b>${x.o?`<s>${won(x.o)}</s>`:''}</div><div class="go">주문하러 가기 ${arrow}</div></div></a>`}).join(''):`<p class="empty">"${esc(q.value)}"에 맞는 상품이 없어요. 다른 이름으로 검색해 보세요.</p>`;
+}
+function setCat(c,scroll){cur=c;tabs.querySelectorAll('.tab').forEach(b=>b.setAttribute('aria-selected',b.dataset.tab===c));const t=tabs.querySelector(`[data-tab="${c}"]`);t&&t.scrollIntoView({block:'nearest',inline:'center'});render();if(scroll)document.getElementById('shop').scrollIntoView({behavior:'smooth'})}
+tabs.addEventListener('click',e=>{const b=e.target.closest('.tab');if(b)setCat(b.dataset.tab)});
+document.addEventListener('click',e=>{const a=e.target.closest('[data-cat]');if(a){e.preventDefault();setCat(a.dataset.cat,true)}});
+q.addEventListener('input',render);sort.addEventListener('change',render);
+render();
+}
+</script>
+</body>
+</html>
