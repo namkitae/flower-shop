@@ -127,7 +127,7 @@ section.band{padding:clamp(56px,8vw,110px) 0}
 .cats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
 .cat{position:relative;border-radius:26px;overflow:hidden;background:#fff;aspect-ratio:4/5;box-shadow:0 10px 30px rgba(74,15,38,.08);transition:transform .5s var(--ease),box-shadow .5s}
 .cat:hover{transform:translateY(-6px);box-shadow:0 24px 50px rgba(74,15,38,.18)}
-.cat img{width:100%;height:78%;object-fit:cover;transition:transform .8s var(--ease)}
+.cat img{width:100%;height:78%;object-fit:contain;background:#fff;padding:6px;transition:transform .8s var(--ease)}
 .cat:hover img{transform:scale(1.06)}
 .cat .lab{position:absolute;inset:auto 0 0;height:22%;display:flex;align-items:center;justify-content:space-between;padding:0 20px;background:#fff}
 .cat b{font-family:"Gowun Batang",serif;font-size:19px;color:var(--wine)}
@@ -165,9 +165,10 @@ section.band{padding:clamp(56px,8vw,110px) 0}
 
 <style>
 .shopbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:26px;position:sticky;top:68px;z-index:20;background:var(--blush);padding:12px 0}
-.tabs{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;flex:1 1 520px;scroll-snap-type:x mandatory}
+.tabs{display:flex;gap:8px;padding:2px;overflow-x:auto;scrollbar-width:none;flex:1 1 520px;scroll-snap-type:x mandatory}
 .tabs::-webkit-scrollbar{display:none}
-.tab{font:inherit;font-size:14px;white-space:nowrap;scroll-snap-align:start;border:1px solid var(--line);background:#fff;color:var(--ink);padding:10px 18px;border-radius:999px;cursor:pointer;transition:all .25s;min-height:44px}
+.tabs{-webkit-mask-image:linear-gradient(90deg,#000 90%,transparent);mask-image:linear-gradient(90deg,#000 90%,transparent);padding-right:30px}
+.tab{flex:none;font:inherit;font-size:14px;white-space:nowrap;scroll-snap-align:start;border:1px solid var(--line);background:#fff;color:var(--ink);padding:10px 18px;border-radius:999px;cursor:pointer;transition:all .25s;min-height:44px}
 .tab[aria-selected=true]{background:var(--wine);border-color:var(--wine);color:#fff}
 .tab span{opacity:.6;margin-left:4px;font-size:12px}
 .search{flex:0 1 280px;display:flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:0 16px;min-height:44px}
@@ -207,23 +208,23 @@ section.band{padding:clamp(56px,8vw,110px) 0}
 </div></section>
 
 <style>
-.vids{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:18px}
-.vid{position:relative;border-radius:28px;overflow:hidden;aspect-ratio:9/12;background:var(--wine)}
-.vid:first-child{aspect-ratio:auto}
-.vid video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.vid::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 50%,rgba(26,7,16,.8))}
+.vids{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.vid{position:relative;border-radius:28px;overflow:hidden;aspect-ratio:4/5;background:#fff;box-shadow:0 14px 40px rgba(74,15,38,.12);display:block}
+.vid img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.vid:hover img{transform:scale(1.05)}
+.vid.contain img{object-fit:contain}
+.vid:not(.contain)::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 55%,rgba(26,7,16,.78))}
 .vid .cap{position:absolute;left:22px;right:22px;bottom:20px;z-index:2;color:#fff}
 .vid .cap b{font-family:"Gowun Batang",serif;font-size:22px;display:block}
 .vid .cap span{font-size:13px;color:#f0d6dd}
-@media(max-width:800px){.vids{grid-template-columns:1fr 1fr}.vid:first-child{grid-column:1/-1;aspect-ratio:16/10}}
+@media(max-width:800px){.vids{grid-template-columns:1fr 1fr;gap:12px}.vid.contain{grid-column:1/-1;aspect-ratio:auto;height:auto}.vid.contain img{position:static;height:auto}.vid .cap b{font-size:17px}.vid .cap span{display:none}.vid .cap{left:14px;right:14px;bottom:14px}}
 </style>
 <section class="band" id="film" style="padding-top:0"><div class="wrap">
-  <div class="head"><div><span class="kicker">FLOWER FILM</span><h2>꽃이 전하는 순간들</h2><p>계절마다 가장 아름다운 꽃으로 정성껏 준비합니다.</p></div></div>
-  <!-- Seedance 2.0 영상 자리: 각 video의 src를 생성한 영상 주소로 바꾸면 됩니다 -->
+  <div class="head"><div><span class="kicker">FLOWER GALLERY</span><h2>꽃이 전하는 순간들</h2><p>기쁜 날도 슬픈 날도, 마음을 담은 꽃으로 함께합니다.</p></div></div>
   <div class="vids">
-    <div class="vid"><video autoplay muted loop playsinline preload="metadata" src="https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20261029_084141_6ac02cf2-9847-4e03-9a9c-81a4ec81dd93.mp4"></video><div class="cap"><b>가장 순수한 축하</b><span>새로운 시작을 응원하는 꽃</span></div></div>
-    <div class="vid"><video autoplay muted loop playsinline preload="metadata" src="https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260701_083907_581a119a-89b7-4c9f-a6ef-560625e0086f.mp4"></video><div class="cap"><b>조용한 위로</b><span>마음을 담아 보내는 추모</span></div></div>
-    <div class="vid"><video autoplay muted loop playsinline preload="metadata" src="https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260330_153826_e9005cf7-a1c7-4c7d-886f-fea22d644a9c.mp4"></video><div class="cap"><b>싱그러운 공간</b><span>오래 함께하는 관엽·화분</span></div></div>
+    <a class="vid contain" href="#shop" data-cat="10F886"><img loading="lazy" src="film-condolence-real.jpg" alt="장례식장에 놓인 근조화환 두 개, 애도의 마음을 전합니다"></a>
+    <a class="vid" href="#shop" data-cat="10F94A"><img loading="lazy" src="film-celebration.jpg" alt="분홍 리본의 화사한 축하 3단 화환"><div class="cap"><b>화사한 축하화환</b><span>개업·승진·결혼을 축하하는 꽃</span></div></a>
+    <a class="vid" href="#shop" data-cat="10F886"><img loading="lazy" src="film-condolence.jpg" alt="흰 국화와 백합으로 만든 근조 2단 화환"><div class="cap"><b>정중한 근조화환</b><span>애도의 마음을 담은 근조 2단</span></div></a>
   </div>
 </div></section>
 
@@ -319,7 +320,7 @@ const pURL=id=>`${BASE}/products/${id}?${REF}`;
 const img=s=>{const [n,h]=s.split('/');return `${BASE}/thumbnail/${n}/500x500/${h}`};
 // [카테고리ID, 이름, 대표이미지(uploaded-files), 설명, 상품들 "id|이미지|코드|이름|판매가|정가|배지|배송"]
 const CATS=[
-['10F94A','축하화환','146199','개업·승진·결혼식',`41143|146166/b61815281f788b014b22ff0fa8a0f2d6.png|d-0001kb|축하3단|49000|100000
+['10F94A','축하화환','41144','개업·승진·결혼식',`41143|146166/b61815281f788b014b22ff0fa8a0f2d6.png|d-0001kb|축하3단|49000|100000
 41144|147272/e656caa707b6084f4b83c08b745c5236.png|d-0002kb|축하3단화환|59000|110000
 39123|138622/7bd729e14ce0dacc78a4865205d6a3a9.png|d-0098|축하3단[대]|130000|150000
 39093|138532/4da4344c1c190ab695fb4d65e0d7a9c7.png|d-0069|축하화환[고급]|140000|160000
@@ -333,7 +334,7 @@ const CATS=[
 38461|136684/914123c1e7969e421e4a864930a09e6f.jpg|f-0005|축하쌀화환1호-10kg|100000|110000
 38463|136688/05ef4d933265351c353c052a99c75e66.jpg|f-0007|축하쌀화환2호-20kg|145000|160000
 38465|136692/8f7ac69355e68ed28661180e31b62267.jpg|f-0009|축하쌀화환3호-30kg|190000|209000`],
-['10F886','근조화환','146200','장례식장·추모',`41147|146184/70ebf677663e47a5e22899b3dbf1ae43.png|e-0001kb|근조3단|49000|100000
+['10F886','근조화환','39068','장례식장·추모',`41147|146184/70ebf677663e47a5e22899b3dbf1ae43.png|e-0001kb|근조3단|49000|100000
 41148|146190/e1c3bd25286edb985912ac0e1aa6b8d8.png|e-0002kb|근조3단화환|59000|110000
 39042|138379/37b94213fb8987b642dc3480bcaf4b48.png|e-0080|근조3단화환[대]|130000|143000
 39041|138376/04ed45da9287664f29972f18ad3ab0b8.png|e-0067|근조3단[고급]|140000|154000
@@ -348,7 +349,7 @@ const CATS=[
 38462|136686/227d7db51b45ce98d16ecdcdde7ff173.jpg|f-0006|근조쌀화환1호-10kg|100000|110000
 38464|136690/5e8b9797e7ad7fbcb3e328b674202655.jpg|f-0008|근조쌀화환2호-20kg|145000|160000
 38466|136694/0f4dc1baf018cb4e906121b044e7ff07.jpg|f-0010|근조쌀화환3호-30kg|190000|209000`],
-['10FB84','동양란','146201','승진·취임·감사',`38291|145686/924ee34a8bf0a6b2fba975617f6fc3fc.png|g-0030|철골소심|50000|60000
+['10FB84','동양란','41031','승진·취임·감사',`38291|145686/924ee34a8bf0a6b2fba975617f6fc3fc.png|g-0030|철골소심|50000|60000
 40500|145580/d6548018af2adb6deb632e0bc431eb23.png|3-d156|황룡금|90000|100000
 41031|145197/d55b2b6a3c25e53fa2d3e4f4cdb3334e.png|g-0096|동양란(총높이 약60cm내외)|99000|109000|BEST
 40494|145587/c708b1fe0f461e690573be05eb7425de.png|3-d1542|태평양|104500|110000
@@ -368,7 +369,7 @@ const CATS=[
 38301|145724/fa817de133c1e5b6b7ed5a108545f67a.png|g-0040|황룡관|153000|170000
 38295|145706/308dcf5539d19f810cbb10d7cd86dfd4.png|g-0034|환희|90000|100000
 38263|145597/389ee79c8593f37b5fb210bb603f28c1.png|g-0002|금기|162000|180000`],
-['10FD54','서양란','146202','개업·생일·기념일',`40945|144504/3e0d56ab36465552ac12409b56ab7261.png|h-0446|만천홍 검정원형(총높이 약39cm)|100000||HOT
+['10FD54','서양란','40939','개업·생일·기념일',`40945|144504/3e0d56ab36465552ac12409b56ab7261.png|h-0446|만천홍 검정원형(총높이 약39cm)|100000||HOT
 40939|144460/da0b304b42e7d61e473888461c687343.png|h-0456|핑크호접 (총높이 약70cm)|140000|154000|BEST
 40941|144472/97f2214b84003c92fb490052f15fc2d1.png|h-0455|감사의 마음/호접란(총높이 약50cm내외)|120000|
 38381|145770/68e54da57742d107a6196379697afc67.png|h-0078|포츈|110000|121000
@@ -388,7 +389,7 @@ const CATS=[
 38352|145765/579c17a48b228ba28f7c1108d702fc30.png|h-0049|에버나잇|140000|
 38350|145764/694edb224358e8c2a4d16b7995d2d972.png|h-0047|애플파이|130000|143000
 38307|145760/b286da98837fb735847bfd73a7979cae.png|h-0004|그린스마일|180000|`],
-['10F0B6','관엽(화분)','146203','개업·이사·사무실',`41073|145531/4e9e77c3968b1e76d7d18e948cae4f4d.png|i-0521|탁상용 스투키 (총 높이 40cm 내외)|50000|
+['10F0B6','관엽(화분)','40933','개업·이사·사무실',`41073|145531/4e9e77c3968b1e76d7d18e948cae4f4d.png|i-0521|탁상용 스투키 (총 높이 40cm 내외)|50000|
 40935|144423/1ee809aa908cc294b016a3ff52186dac.png|i-0399|뱅갈고무나무 (흰색원형화분)|110000|130000
 41072|145526/8fa1eb0b943af7185de48a26f54e8f28.png|i-0520|탁상용 금전수 (총 높이 40cm 내외)|50000|
 41028|145166/fad8be65d9e5eb1d835ecdd34a1bd2c2.png|i-0516|이레카야자 흰색(총높이 약160cm)|120000|140000
@@ -408,7 +409,7 @@ const CATS=[
 40981|144781/5ea1c761c62307c1fc6041a3189ededd.png|i-0481|녹보수 흰색원형(총높이 약170cm)|148000|165000
 40980|144772/d5041ee097645f06d689fce1dccda2b2.png|i-0480|녹보수 흰색사각(총높이 약110cm)|110000|130000
 40994|144876/c0501325eda10c88f9f6a3848bda594c.png|i-0490|크로톤 회색사각(총높이 약110cm)|99000|110000`],
-['10F2B1','꽃바구니/다발','146204','생일·기념일·병문안',`41060|145430/b15bfdc7abf14a8fdcd18a7933ee7509.png|a-0279|혼합바구니 (총높이 약35cm)|60000|70000
+['10F2B1','꽃바구니/다발','41058','생일·기념일·병문안',`41060|145430/b15bfdc7abf14a8fdcd18a7933ee7509.png|a-0279|혼합바구니 (총높이 약35cm)|60000|70000
 41034|145226/49b7a8d7b1a3e801470d0292b97af2ff.png|a-0260|혼합바구니 (가로 약15cm)|60000|70000
 41068|145498/9d613ef535829366cf74893f02ff32ca.png|a-0285|혼합바구니 (총높이 약35cm)|63000|69200
 41048|145331/b708f85c768788e880f5e18596ff39ee.png|a-0270|핑크혼합바구니 (총높이 약35cm)|60000|66200|BEST
@@ -428,7 +429,7 @@ const CATS=[
 40517|141871/94577488307d53b786b02e01d39452f6.png|a-0125|따스한햇살|55000|65000
 40531|141911/9263c1e8c36ee5ec6a24d771512f6ca4.png|a-0139|사랑의맹세|89000|99000
 40545|149342/4a04ad8809a397c6381eff4aff865aae.png|a-0154|좋은날|79000|89000`],
-['10F93D','분재','146205','취임·장수·소장',`40828|143567/b467d9cf2eb1a079240468446a30978d.png|i-0273|인삼팬더|50000|60000
+['10F93D','분재','38849','취임·장수·소장',`40828|143567/b467d9cf2eb1a079240468446a30978d.png|i-0273|인삼팬더|50000|60000
 38257|135763/c5337b4a770091d8497da24185c08f65.jpg|j-0031|해송(분재)|225000|250000
 38249|135725/2c2dc678018b2dfb77a4b7ce6d59e818.jpg|j-0023|진백(분재)|155000|175000
 38255|135753/9ee02f2a02b6a7aff178c032aca4542d.jpg|j-0029|해송(분재)|270000|300000
@@ -444,7 +445,7 @@ const CATS=[
 38250|135729/c6e12594094f9cd156dc3cd58d27e8c2.jpg|j-0024|진백(분재)|190000|210000
 39562|139582/855d8db3b77534842c7bd06893133cf8.jpg|E2i64|해송|230000|260000
 38240|135681/a80ecd92ca0319cb1e7d740a77f30c98.jpg|j-0014|해송|320000|350000`],
-['10F66E','과일바구니','146206','명절·감사·병문안',`41117|145989/cccdef45b4e6e14c8b8fd8bd48515808.png|q-0006|과일바구니|140000|160000||수도권배송
+['10F66E','과일바구니','41117','명절·감사·병문안',`41117|145989/cccdef45b4e6e14c8b8fd8bd48515808.png|q-0006|과일바구니|140000|160000||수도권배송
 41120|146002/00bc498c7ae65ca1e1cc4957283dbfa7.png|q-0007|과일바구니|170000|190000||수도권배송
 41121|146011/5d548eac5ad9ae08e043dd65b547d4a4.png|q-0008|과일바구니|200000|220000||수도권배송
 41122|146013/804de791900b86244d5296d6ce5399a5.png|q-0009|과일바구니|120000|140000||수도권배송`]
@@ -457,7 +458,7 @@ const arrow='<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke=
 
 document.getElementById('statCount').textContent=ALL.length;
 document.getElementById('menu').innerHTML=CATS.map(([cid,n])=>`<a href="#shop" data-cat="${cid}">${n}</a>`).join('');
-document.getElementById('cats').innerHTML=CATS.map(([cid,n,u,d,rows])=>`<a class="cat" href="#shop" data-cat="${cid}"><img loading="lazy" src="${BASE}/uploaded-files/download/${u}" alt="${n}"><div class="lab"><div><b>${n}</b><br><small>${d} · ${rows.trim().split('\n').length}개</small></div><span class="arr">${arrow}</span></div></a>`).join('');
+document.getElementById('cats').innerHTML=CATS.map(([cid,n,u,d,rows])=>`<a class="cat" href="#shop" data-cat="${cid}"><img loading="lazy" src="${(ALL.find(x=>x.id===u)||{}).img}" alt="${n} 대표 상품"><div class="lab"><div><b>${n}</b><br><small>${d} · ${rows.trim().split('\n').length}개</small></div><span class="arr">${arrow}</span></div></a>`).join('');
 
 const pick=ids=>ids.map(id=>ALL.find(x=>x.id===id)).filter(Boolean);
 document.getElementById('heroStack').innerHTML=pick(['40939','41058','39096']).map(x=>`<a href="${pURL(x.id)}" target="_blank" rel="noopener"><img src="${x.img}" alt="${esc(x.name)}"><span>${esc(x.name)} · ${won(x.p)}</span></a>`).join('');
